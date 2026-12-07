@@ -15,12 +15,12 @@
   "observability": { "enabled": true },
 
   "vars": {
-    "NAME": "Your name",              // ← nickname or first name (it's public!)
-    "TAGLINE": "Your tagline here",   // ← one line about you
-    "EMOJI": "🚀",
-    // ← pick a number 1–83 from SWAPI people (17 doesn't exist),
+    "NAME": "Lassna Diarra",              // ← nickname or first name (it's public!)
+    "TAGLINE": "Best of 2015-2016 OM",   // ← one line about you
+    "EMOJI": "⚽️",
+    // ← pick a number -833 from SWAPI people (17 doesn't exist),
     //   e.g. 1 Luke, 4 Darth Vader, 14 Han Solo, 20 Yoda
-    "CHARACTER_ID": "1",
+    "CHARACTER_ID": "10",
     "HUB_URL": "https://arena.cf2026iscte.nobledemos.com"   // ← don't change
   }
 }
