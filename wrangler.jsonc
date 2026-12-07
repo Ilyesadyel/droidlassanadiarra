@@ -15,7 +15,7 @@
   "observability": { "enabled": true },
 
   "vars": {
-    "NAME": "Lassna Diarra",              // ← nickname or first name (it's public!)
+    "NAME": "Lassana Diarra",              // ← nickname or first name (it's public!)
     "TAGLINE": "Best of 2015-2016 OM",   // ← one line about you
     "EMOJI": "⚽️",
     // ← pick a number -833 from SWAPI people (17 doesn't exist),
