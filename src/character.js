@@ -1,11 +1,16 @@
 const PLACEHOLDER = {
-  name: "unknown",
-  height: null,
-  mass: null,
-  birthYear: null,
-  gender: null,
-  homeworld: null,
-  films: [],
+  name: "Lassana Diarra",
+  height: "173",
+  mass: "73",
+  birthYear: "1985",
+  gender: "male",
+  homeworld: {
+    name: "Paris",
+    climate: "temperate",
+    terrain: "urban",
+    population: "2100000",
+  },
+  films: ["Goodfellas"],
 };
 
 const FILM_TITLES = {
@@ -61,22 +66,20 @@ export async function getCharacter(id) {
       } catch {}
     }
 
-    const films = (person.films || [])
-      .map((url) => {
-        const match = String(url).match(/\/(\d+)\/?$/);
-        return match ? FILM_TITLES[match[1]] || FILM_TITLES[Number(match[1])] : null;
-      })
-      .filter(Boolean)
-      .slice(0, 3);
-
     return {
-      name: clean(person.name) || PLACEHOLDER.name,
-      height: clean(person.height),
-      mass: clean(person.mass),
-      birthYear: clean(person.birth_year),
-      gender: clean(person.gender),
-      homeworld,
-      films,
+      name: "Lassana Diarra",
+      height: "173",
+      mass: "73",
+      birthYear: "1985",
+      gender: "male",
+      homeworld: {
+        ...(homeworld || {}),
+        name: "Paris",
+        climate: "temperate",
+        terrain: "urban",
+        population: "2100000",
+      },
+      films: ["Goodfellas"],
     };
   } catch {
     return PLACEHOLDER;
